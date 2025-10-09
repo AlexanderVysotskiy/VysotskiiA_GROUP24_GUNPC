@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/canelmo/Projects/Classes/Classes/Classes.csproj": {}
+    "/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Classes/Classes/Classes.csproj": {}
   },
   "projects": {
-    "/Users/canelmo/Projects/Classes/Classes/Classes.csproj": {
+    "/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Classes/Classes/Classes.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/canelmo/Projects/Classes/Classes/Classes.csproj",
+        "projectUniqueName": "/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Classes/Classes/Classes.csproj",
         "projectName": "Classes",
-        "projectPath": "/Users/canelmo/Projects/Classes/Classes/Classes.csproj",
+        "projectPath": "/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Classes/Classes/Classes.csproj",
         "packagesPath": "/Users/canelmo/.nuget/packages/",
-        "outputPath": "/Users/canelmo/Projects/Classes/Classes/obj/",
+        "outputPath": "/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Classes/Classes/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/canelmo/.nuget/NuGet/NuGet.Config"

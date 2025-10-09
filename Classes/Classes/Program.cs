@@ -42,7 +42,7 @@ class Program
             Console.WriteLine("Неверный ввод");
             Environment.Exit(1);
         }
-        Console.WriteLine("Укажите минимальный урон оружия (20-40):");
+        Console.WriteLine("Укажите максимальный урон оружия (20-40):");
         if (!int.TryParse(Console.ReadLine(), out int maxDamage) || !(maxDamage <= 40 && maxDamage >= 20))
         {
             Console.WriteLine("Неверный ввод");
@@ -56,8 +56,9 @@ class Program
         unit.EquipHelm(helm);
         unit.EquipHelm(shell);
         unit.EquipHelm(boots);
-        Console.WriteLine("Общий показатель брони равен: ", unit.Armour);
-        Console.WriteLine("Фактическое значение здоровье равно: ", unit.GetRealHealth());
+        Console.WriteLine("Общий показатель брони равен: {0}", unit.Armour);
+        Console.WriteLine("Фактическое значение здоровья равно: {0}", unit.GetRealHealth());
+
     }
 }
 
