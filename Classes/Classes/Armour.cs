@@ -10,7 +10,7 @@ public class Helm
     }
     public Helm(float armour,string name = "Helm") : this(name)
     {
-        if (armour >= 0 || armour <= 1)
+        if (armour >= 0 && armour <= 1)
         {
             Armour = armour;
         }
@@ -30,7 +30,7 @@ public class Shell
     }
     public Shell(float armour, string name = "Shell") : this(name)
     {
-        if (armour >= 0 || armour <= 1)
+        if (armour >= 0 && armour <= 1)
         {
             Armour = armour;
         }
@@ -50,7 +50,7 @@ public class Boots
     }
     public Boots(float armour, string name = "Boots") : this(name)
     {
-        if (armour >= 0 || armour <= 1)
+        if (armour >= 0 && armour <= 1)
         {
             Armour = armour;
         }

@@ -50,12 +50,12 @@ class Program
         }
         var unit = new Unit(name, health);
         var helm = new Helm(helm_armour);
-        var shell = new Helm(shell_armour);
-        var boots = new Helm(boots_armour);
+        var shell = new Shell(shell_armour);
+        var boots = new Boots(boots_armour);
         var weapon = new Weapon(weapon_name, minDamage, maxDamage);
         unit.EquipHelm(helm);
-        unit.EquipHelm(shell);
-        unit.EquipHelm(boots);
+        unit.EquipShell(shell);
+        unit.EquipBoots(boots);
         Console.WriteLine("Общий показатель брони равен: {0}", unit.Armour);
         Console.WriteLine("Фактическое значение здоровья равно: {0}", unit.GetRealHealth());
 

@@ -33,8 +33,8 @@ public class Weapon
             maxDamage = 10;
 
         }
-        minDamage = minDamage;
-        maxDamage = maxDamage;
+        this.minDamage = minDamage;
+        this.maxDamage = maxDamage;
     }
 	public int GetDamage() {
         return (minDamage + maxDamage) / 2;
