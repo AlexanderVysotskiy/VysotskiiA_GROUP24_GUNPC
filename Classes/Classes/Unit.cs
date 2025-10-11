@@ -9,14 +9,14 @@ public class Unit
     public Boots _boots;
     public string Name { get; }
     public float Health => _health;
-	public int Damage;
+    public Interval Damage { get; }
     public float Armour => _armour;
-    public Unit(float health) : this("Unknown Unit", health) {}
-    public Unit(string name, float health)
+    public Unit(float health, int minDamage, int maxDamage) : this("Unknown Unit", health, minDamage, maxDamage) {}
+    public Unit(string name, float health, int minDamage, int maxDamage)
     {
         Name = name;
         _health = health;
-		Damage = 5;
+        Damage = new Interval(minDamage, maxDamage);
         _armour = 0.6f;
 
     }
@@ -42,6 +42,11 @@ public class Unit
     {
         _boots = boots;
         _armour += boots.Armour;
+    }
+
+    public override string ToString()
+    {
+        return $"Unit: {Name}, Health: {Health}, Armour: {Armour}";
     }
 }
 
