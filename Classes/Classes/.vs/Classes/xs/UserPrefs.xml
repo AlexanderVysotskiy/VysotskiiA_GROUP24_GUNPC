@@ -1,3 +1,29 @@
 ﻿<Properties StartupConfiguration="{F467600B-1B30-4C23-839E-97927D63CE69}|Default">
   <MultiItemStartupConfigurations />
+<<<<<<< Updated upstream
+=======
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Classes PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="Weapon.cs">
+    <Files>
+      <File FileName="Weapon.cs" Line="16" Column="3" />
+      <File FileName="Armour.cs" />
+      <File FileName="Program.cs" />
+      <File FileName="Unit.cs" />
+      <File FileName="Interval.cs" />
+      <File FileName="Room.cs" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Classes" selected="True" />
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+>>>>>>> Stashed changes
 </Properties>

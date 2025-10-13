@@ -1,0 +1,15 @@
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/bin/Debug/net6.0/Collections
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/bin/Debug/net6.0/Collections.deps.json
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/bin/Debug/net6.0/Collections.runtimeconfig.json
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/bin/Debug/net6.0/Collections.dll
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/bin/Debug/net6.0/Collections.pdb
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/obj/Debug/net6.0/Collections.csproj.AssemblyReference.cache
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/obj/Debug/net6.0/Collections.GeneratedMSBuildEditorConfig.editorconfig
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/obj/Debug/net6.0/Collections.AssemblyInfoInputs.cache
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/obj/Debug/net6.0/Collections.AssemblyInfo.cs
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/obj/Debug/net6.0/Collections.csproj.CoreCompileInputs.cache
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/obj/Debug/net6.0/Collections.dll
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/obj/Debug/net6.0/refint/Collections.dll
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/obj/Debug/net6.0/Collections.pdb
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/obj/Debug/net6.0/Collections.genruntimeconfig.cache
+/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/obj/Debug/net6.0/ref/Collections.dll

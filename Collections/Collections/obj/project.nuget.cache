@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "AGqxSub6GpGuqNzb/FAh9O6xQ3NFeA1SI02YznHBQhqpLQjj/SWI8E4Fpuv2jkbbsixfKTRuF9I0p5BCJOxGUg==",
+  "success": true,
+  "projectFilePath": "/Users/canelmo/VysotskiiA_GROUP24_GUNPC/Collections/Collections/Collections.csproj",
+  "expectedPackageFiles": [
+    "/Users/canelmo/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/canelmo/.nuget/packages/microsoft.netcore.app.host.osx-x64/6.0.31/microsoft.netcore.app.host.osx-x64.6.0.31.nupkg.sha512",
+    "/Users/canelmo/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}
